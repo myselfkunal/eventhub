@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>EventHub</h1>
+    <p>Club events, one click to register.</p>
+  </header>
+  <main>
+    <p id="status" class="status"></p>
+    <section id="events" class="events"></section>
+  </main>
+  <dialog id="register-dialog">
+    <form id="register-form" method="dialog">
+      <h2 id="dialog-title">Register</h2>
+      <label>Name <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <p id="form-message" class="form-message"></p>
+      <div class="actions">
+        <button type="button" id="cancel">Cancel</button>
+        <button type="submit">Register</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

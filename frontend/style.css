@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7f9; color: #1d2430; }
+header { background: #1f8a4c; color: #fff; padding: 32px 24px; }
+header h1 { margin: 0 0 4px; }
+header p { margin: 0; opacity: 0.9; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.status { color: #b42318; }
+.events { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+.card h2 { margin: 0; font-size: 18px; }
+.card .meta { color: #5b6573; font-size: 14px; }
+.card .seats { font-size: 14px; }
+.card button { margin-top: auto; }
+button { background: #1f8a4c; color: #fff; border: 0; border-radius: 8px; padding: 10px 14px; font-size: 14px; cursor: pointer; }
+button:disabled { background: #9aa3ad; cursor: not-allowed; }
+button[type="button"] { background: #e3e6ea; color: #1d2430; }
+dialog { border: 0; border-radius: 12px; padding: 24px; width: min(420px, 90vw); }
+dialog form { display: flex; flex-direction: column; gap: 12px; }
+dialog h2 { margin: 0; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+input { padding: 10px; border: 1px solid #cdd2d8; border-radius: 8px; font-size: 14px; }
+.actions { display: flex; justify-content: flex-end; gap: 8px; }
+.form-message { margin: 0; font-size: 14px; min-height: 18px; }
